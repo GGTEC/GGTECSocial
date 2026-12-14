@@ -1,8 +1,0 @@
-Zelvadia by @japaneseperson, CC BY-SA 4.0
-https://blockbenchworkshop.com/model/japaneseperson/zelvadia
-https://creativecommons.org/licenses/by-sa/4.0/
-Based on Fire Dragon Minecraft by @nyxaris, CC BY 4.0
-https://blockbenchworkshop.com/model/nyxaris/fire-dragon-minecraft
-https://creativecommons.org/licenses/by/4.0/
-Changes by GGDragons: format conversion, scaling, sampling of animations and runtime integration.
-Derived Zelvadia model, texture and animation assets are licensed CC BY-SA 4.0.
